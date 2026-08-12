@@ -375,21 +375,3 @@
 "AppleTV6,3": {"name": "Apple TV 4K (2nd Gen, Wi-Fi + Ethernet, 2021)", "a_number": "A2305", "emc": "3225", "apple_id": "AppleTV6,3"},
 "AppleTV11,1": {"name": "Apple TV 4K (3rd Gen, 2022)", "a_number": "A2843", "emc": "3818", "apple_id": "AppleTV11,1"},
 "AppleTV11,2": {"name": "Apple TV 4K (3rd Gen, Wi-Fi + Ethernet, 2022)", "a_number": "A2844", "emc": "3819", "apple_id": "AppleTV11,2"}
-
-# CURRENT APPLE-PUBLISHED MODEL-NUMBER REFERENCE (internal non-Mac identifiers not invented)
-# iPhone 17 Pro Max (2025): A3257 (US/PR), A3525, A3527, A3526
-# iPhone 17 Pro (2025): A3256 (US/PR), A3522, A3524, A3523
-# iPhone 17 (2025): A3258 (US/PR), A3519, A3521, A3520
-# iPhone Air (2025): A3260, A3516, A3518, A3517
-# iPhone 16e (2025): A3212 (US/PR), A3408, A3410, A3409
-# iPad Pro 11-inch (M5, 2025): A3357 Wi-Fi, A3358 Cellular, A3359 China Cellular
-# iPad Pro 13-inch (M5, 2025): A3360 Wi-Fi, A3361 Cellular, A3362 China Cellular
-# iPad Air 11-inch (M3, 2025): A3266 Wi-Fi, A3267 Cellular, A3270 China Cellular
-# iPad Air 13-inch (M3, 2025): A3268 Wi-Fi, A3269 Cellular, A3271 China Cellular
-# iPad (A16, 2025): A3354 Wi-Fi, A3355 Cellular, A3356 China Cellular
-# iPad Air 11-inch (M4, 2026): A3459 Wi-Fi, A3460 Cellular, A3463 China Cellular
-# iPad Air 13-inch (M4, 2026): A3461 Wi-Fi, A3462 Cellular, A3464 China Cellular
-# Apple Watch Series 10 (2024): A2997/A2999 GPS; A3001/A3003 Cellular (regional variants exist)
-# Apple Watch Series 11 (2025): A3331/A3333 GPS; A3335/A3337 Cellular (regional variants exist)
-# Apple Watch SE 3 (2025): A3324/A3325 GPS; A3326/A3328 Cellular (regional variants exist)
-# Apple Watch Ultra 3 (2025): A3281 (most regions), A3282 (China mainland)
